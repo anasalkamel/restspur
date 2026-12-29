@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RestSpur</title>
+<meta name="description" content="Vergleicht ein Original mit der geschwärzten Fassung und zeigt, wo ein entfernter Name noch steht.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b class="brand">RestSpur</b><button type="button" class="link" id="lang"></button></header>
+<main>
+  <section class="intro"><h1 data-t="h1"></h1><p data-t="lead"></p></section>
+  <div class="work">
+    <form id="form" autocomplete="off">
+      <label for="original"><b data-t="original"></b></label><p class="hint" id="d1" data-t="originalD"></p><input type="file" id="original" accept="application/pdf,.pdf" aria-describedby="d1"><p class="chosen" data-chosen="original"></p>
+      <label for="release"><b data-t="release"></b></label><p class="hint" id="d2" data-t="releaseD"></p><input type="file" id="release" accept="application/pdf,.pdf" aria-describedby="d2"><p class="chosen" data-chosen="release"></p>
+      <label for="more"><b data-t="more"></b></label><p class="hint" id="d3" data-t="moreD"></p><input type="file" id="more" multiple aria-describedby="d3"><p class="chosen" data-chosen="more"></p>
+      <label for="own"><b data-t="own"></b></label><p class="hint" id="d4" data-t="ownD"></p><textarea id="own" rows="3" spellcheck="false" aria-describedby="d4"></textarea>
+      <div class="row send"><button class="btn" id="go" data-t="go"></button><button type="button" class="link" id="demo" data-t="demo"></button><button type="button" class="link" id="clear" data-t="clear"></button></div>
+    </form>
+    <section id="result" aria-live="polite"></section>
+  </div>
+  <section class="facts"><h2 data-t="factsH"></h2><ul id="facts"></ul></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

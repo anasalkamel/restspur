@@ -1,0 +1,1 @@
+pdf.js 6.5.438 (legacy build). One change in pdf.worker.min.mjs: getTextContent keeps U+00AD glyphs, because some PDF writers store visible hyphens and minus signs with that code.

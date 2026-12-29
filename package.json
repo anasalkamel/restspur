@@ -1,0 +1,1 @@
+{"name":"restspur","version":"0.1.0","private":true,"type":"module","description":"Checks whether names removed from a document still stand elsewhere in the files that go out.","scripts":{"build":"node build_single.mjs","test":"node test/unit.mjs","test:browser":"node test/browser.mjs test"}}
